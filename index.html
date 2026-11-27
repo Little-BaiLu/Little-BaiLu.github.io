@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>白百流云 · 循此苦旅，终抵群星</title>
+<meta name="description" content="百解BaiJay 的个人站点，正在迁移中。">
+<meta property="og:title" content="白百流云 · 循此苦旅，终抵群星">
+<meta property="og:description" content="百解BaiJay 的个人站点，正在迁移中。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%237aa2f7'/%3E%3C/svg%3E">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    background:#0d1117;
+    background-image:
+      radial-gradient(circle at 15% 15%,rgba(122,162,247,.18),transparent 45%),
+      radial-gradient(circle at 85% 80%,rgba(187,154,247,.15),transparent 45%),
+      radial-gradient(circle at 50% 120%,rgba(125,207,255,.10),transparent 60%);
+    color:#c9d1d9;
+    display:flex;align-items:center;justify-content:center;
+    min-height:100vh;padding:24px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .card{
+    max-width:620px;width:100%;text-align:center;
+    padding:56px 40px;
+    border:1px solid rgba(122,162,247,.18);
+    border-radius:20px;
+    background:rgba(22,27,34,.55);
+    backdrop-filter:blur(8px);
+    box-shadow:0 24px 60px rgba(0,0,0,.45);
+  }
+  .badge{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:13px;letter-spacing:.04em;
+    color:#7aa2f7;
+    border:1px solid rgba(122,162,247,.35);
+    border-radius:999px;
+    padding:6px 14px;
+    margin-bottom:28px;
+  }
+  .dot{
+    width:7px;height:7px;border-radius:50%;background:#7aa2f7;
+    box-shadow:0 0 0 0 rgba(122,162,247,.7);
+    animation:pulse 2s infinite;
+  }
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(122,162,247,.6)}
+    70%{box-shadow:0 0 0 10px rgba(122,162,247,0)}
+    100%{box-shadow:0 0 0 0 rgba(122,162,247,0)}
+  }
+  h1{
+    font-size:clamp(28px,6vw,44px);
+    font-weight:700;
+    letter-spacing:.04em;
+    background:linear-gradient(120deg,#7aa2f7,#bb9af7 55%,#7dcfff);
+    -webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;
+    color:#7aa2f7;
+    margin-bottom:14px;
+  }
+  .sub{
+    font-size:clamp(13px,3.4vw,16px);
+    color:#8b949e;
+    letter-spacing:.16em;
+    margin-bottom:34px;
+  }
+  .sub::before,.sub::after{content:"=";opacity:.4;margin:0 10px}
+  p.msg{
+    font-size:15px;line-height:1.9;color:#8b949e;
+    margin-bottom:38px;
+  }
+  p.msg strong{color:#c9d1d9;font-weight:600}
+  .links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  a.btn{
+    display:inline-block;
+    padding:12px 26px;
+    border-radius:10px;
+    font-size:14px;
+    text-decoration:none;
+    transition:transform .18s ease,border-color .18s ease,background .18s ease;
+  }
+  a.primary{
+    color:#0d1117;font-weight:600;
+    background:linear-gradient(120deg,#7aa2f7,#bb9af7);
+  }
+  a.ghost{
+    color:#c9d1d9;
+    border:1px solid rgba(139,148,158,.35);
+  }
+  a.btn:hover{transform:translateY(-2px)}
+  a.ghost:hover{border-color:rgba(122,162,247,.6);background:rgba(122,162,247,.08)}
+  footer{
+    margin-top:44px;
+    font-size:12px;
+    color:#484f58;
+    line-height:1.8;
+  }
+  @media (max-width:480px){
+    .card{padding:40px 22px;border-radius:16px}
+    p.msg{font-size:14px}
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="badge"><span class="dot"></span>站点迁移中</div>
+
+    <h1>白百流云</h1>
+    <div class="sub">循此苦旅，终抵群星</div>
+
+    <p class="msg">
+      这里将会是 <strong>百解BaiJay</strong> 的新家。<br>
+      旧博客还在线，新的内容正在搬过来，稍后见。
+    </p>
+
+    <div class="links">
+      <a class="btn primary" href="https://baijay233.github.io/" rel="noopener">前往旧站</a>
+      <a class="btn ghost" href="https://github.com/" rel="noopener">GitHub</a>
+    </div>
+
+    <footer>
+      © 2010 – 2026 BaiJay<br>
+      Powered by GitHub Pages
+    </footer>
+  </main>
+</body>
+</html>
